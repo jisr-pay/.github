@@ -7,7 +7,7 @@ anything intentionally not applicable as "N/A".
 <!-- What does this change do, and why? -->
 
 ## Related
-<!-- Issues this resolves: Fixes #12, Closes #34, or N/A. -->
+<!-- Required: Closes #<issue_id> for the issue implemented. -->
 
 ## Verification
 - [ ] Tests pass

@@ -16,9 +16,14 @@ Testnet-only, and maintained by two human owners.
 ## Steps
 
 1. Find or open an issue that describes the change.
-2. Create a branch from a fresh clone of `origin/main`.
+2. Create a branch from a fresh clone of `origin/main`; use `feat/<topic>`,
+   `fix/<topic>`, `docs/<topic>`, or `test/<topic>`.
 3. Make small, focused commits in the repository's existing style.
-4. Open a pull request with a description and any relevant acceptance criteria.
+4. Open a pull request explaining the problem, resulting behavior, acceptance
+   criteria, and actual verification commands/results. Include `Closes #<issue_id>`
+   for the issue implemented. Open an issue first when there is no tracking issue.
+   Include screenshots for visible changes; check English, Arabic, and RTL.
+   Required CI checks must pass before merging.
 5. Wait for a review from one of the owners.
 
 ## Licensing

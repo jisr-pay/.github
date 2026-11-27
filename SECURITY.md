@@ -10,7 +10,8 @@ Please report security issues privately, not in public issues:
 
 - Use GitHub **Security Advisories** (available in each repository under
   *Security → Report a vulnerability*), or
-- Open a private issue titled `SECURITY:` and mention an organization owner.
+- If private reporting is unavailable, request a private reporting channel from
+  a maintainer without disclosing vulnerability details in a public issue.
 
 Include a minimal reproducer and, if known, the affected components.
 
